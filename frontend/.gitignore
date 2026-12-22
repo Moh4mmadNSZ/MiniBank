@@ -1,0 +1,13 @@
+# Build output
+dist/
+
+# Dependencies
+node_modules/
+
+# Test & coverage artifacts
+coverage/
+
+# Local environment overrides (never commit secrets or live URLs)
+.env
+.env.*
+!.env.example
