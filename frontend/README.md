@@ -72,7 +72,7 @@ is untouched):
 2. Uploads `frontend/dist` and deploys with the official Pages actions
    (`configure-pages`, `upload-pages-artifact`, `deploy-pages`), least-privilege
    permissions (`contents: read`, `pages: write`, `id-token: write`).
-3. Triggers on pushes to `main` that touch `frontend/**`, plus manual
+3. Triggers on pushes to `master` that touch `frontend/**`, plus manual
    `workflow_dispatch`.
 
 The site is served at `https://<user>.github.io/MiniBank/` with hash routing
